@@ -37,6 +37,7 @@ Use Svelte `transition:` / `in:` / `out:` for simple block motion and `{#key}` s
 - Lenis, ScrollSmoother, or eased page scrolling across routes: [Smooth scrolling](references/smooth-scroll.md), plus the [hook mapping](references/sveltekit-navigation.md#settled-state-focus-and-scroll).
 - Curtains, first-visit preloaders, and shared-element morphs: [Transition archetypes](references/transition-archetypes.md), plus the [layout integration](references/sveltekit-navigation.md#curtains-preloaders-and-shared-elements).
 - Touch, viewport changes, and device budgets: [Devices and input](references/devices.md).
+- Tauri, Electron, or Wails desktop shells: [Desktop webviews](references/desktop-webviews.md).
 - Before calling work done: [Verification](references/verification.md).
 
 Install the [official GSAP skills](https://github.com/greensock/gsap-skills) alongside this repository. Load `gsap-core` for API details and `gsap-frameworks` for component setup only as needed.

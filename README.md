@@ -123,6 +123,7 @@ animaxxing-skills/
   shared/
     initialization.md    # Canonical recovery and first-load guidance
     devices.md           # Canonical device tiers, touch, viewport, and budgets
+    desktop-webviews.md  # Canonical Tauri, Electron, and Wails shell guidance
     smooth-scroll.md     # Canonical scroller lifecycle through navigation
     transition-archetypes.md # Canonical curtain, preloader, shared-element, and persistent canvas rules
   scripts/
@@ -186,6 +187,7 @@ animaxxing-skills/
         motion-system.md
         initialization.md # Packaged recovery and first-load contract
         devices.md        # Packaged device and input tiers
+        desktop-webviews.md # Packaged desktop shell guidance
         smooth-scroll.md  # Packaged scroller lifecycle
         transition-archetypes.md # Packaged curtains, preloaders, shared elements
         verification.md
@@ -198,6 +200,7 @@ animaxxing-skills/
         motion-system.md
         initialization.md # Packaged recovery and first-load contract
         devices.md        # Packaged device and input tiers
+        desktop-webviews.md # Packaged desktop shell guidance
         smooth-scroll.md  # Packaged scroller lifecycle
         transition-archetypes.md # Packaged curtains, preloaders, shared elements
         verification.md
@@ -210,6 +213,7 @@ animaxxing-skills/
         motion-system.md
         initialization.md # Packaged recovery and first-load contract
         devices.md        # Packaged device and input tiers
+        desktop-webviews.md # Packaged desktop shell guidance
         smooth-scroll.md  # Packaged scroller lifecycle
         transition-archetypes.md # Packaged curtains, preloaders, shared elements
         verification.md
@@ -222,6 +226,7 @@ animaxxing-skills/
         motion-system.md
         initialization.md # Packaged recovery and first-load contract
         devices.md        # Packaged device and input tiers
+        desktop-webviews.md # Packaged desktop shell guidance
         smooth-scroll.md  # Packaged scroller lifecycle
         transition-archetypes.md # Packaged curtains, preloaders, shared elements
         verification.md
@@ -234,6 +239,7 @@ animaxxing-skills/
         motion-system.md
         initialization.md # Packaged recovery and first-load contract
         devices.md        # Packaged device and input tiers
+        desktop-webviews.md # Packaged desktop shell guidance
         smooth-scroll.md  # Packaged scroller lifecycle
         transition-archetypes.md # Packaged curtains, preloaders, shared elements
         verification.md
@@ -246,6 +252,7 @@ animaxxing-skills/
         motion-system.md
         initialization.md # Packaged recovery and first-load contract
         devices.md        # Packaged device and input tiers
+        desktop-webviews.md # Packaged desktop shell guidance
         smooth-scroll.md  # Packaged scroller lifecycle
         transition-archetypes.md # Packaged curtains, preloaders, shared elements
         verification.md
@@ -257,6 +264,7 @@ animaxxing-skills/
         motion-system.md
         initialization.md # Packaged recovery and first-load contract
         devices.md        # Packaged device and input tiers
+        desktop-webviews.md # Packaged desktop shell guidance
         smooth-scroll.md  # Packaged scroller lifecycle
         transition-archetypes.md # Packaged curtains, preloaders, shared elements
         verification.md

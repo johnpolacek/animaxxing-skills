@@ -47,6 +47,7 @@ Use cross-document View Transitions for snapshot morphs or page crossfades, with
 - Lenis, ScrollSmoother, or eased page scrolling across documents and swaps: [Smooth scrolling](references/smooth-scroll.md), plus [per-document scrollers](references/page-load.md#smooth-scrolling) and [one scroller under a swap router](references/spa-navigation.md#smooth-scrolling-curtains-and-shared-elements).
 - Curtains, first-visit preloaders, and shared-element morphs: [Transition archetypes](references/transition-archetypes.md), plus the [full-document](references/page-load.md#curtains-and-preloaders) and [same-document](references/spa-navigation.md#smooth-scrolling-curtains-and-shared-elements) integration.
 - Touch, viewport changes, and device budgets: [Devices and input](references/devices.md).
+- Tauri, Electron, or Wails desktop shells: [Desktop webviews](references/desktop-webviews.md).
 - Before calling work done: [Verification](references/verification.md).
 
 Install the [official GSAP skills](https://github.com/greensock/gsap-skills) alongside this repository. Load `gsap-core` for API details and the relevant plugin skill only as needed.

@@ -4,6 +4,12 @@ All notable changes to Animaxxing Skills are documented here. Releases follow [S
 
 ## [Unreleased]
 
+## [0.39.0] - 2026-10-28
+
+### Added
+
+- Framework skills package `references/desktop-webviews.md` for Tauri, Electron, and Wails shells: engine differences, no server rendering, window focus and resizing, drag regions, asset URLs for WebGL textures, desktop pacing, and checks.
+
 ## [0.38.0] - 2026-10-08
 
 ### Fixed

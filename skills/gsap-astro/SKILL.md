@@ -38,6 +38,7 @@ Use `transition:name` / `transition:animate` for snapshot morphs, fades, or slid
 - Lenis, ScrollSmoother, or eased page scrolling across swaps: [Smooth scrolling](references/smooth-scroll.md), plus the [router integration](references/client-router-navigation.md#scroll).
 - Curtains, first-visit preloaders, and shared-element morphs: [Transition archetypes](references/transition-archetypes.md), plus the [event mapping](references/client-router-navigation.md#curtains-preloaders-and-shared-elements).
 - Touch, viewport changes, and device budgets: [Devices and input](references/devices.md).
+- Tauri, Electron, or Wails desktop shells: [Desktop webviews](references/desktop-webviews.md).
 - Before calling work done: [Verification](references/verification.md).
 
 Install the [official GSAP skills](https://github.com/greensock/gsap-skills) alongside this repository. Load `gsap-core` for API details and `gsap-frameworks` for component setup only as needed.

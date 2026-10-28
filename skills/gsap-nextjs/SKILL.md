@@ -37,6 +37,7 @@ Use React `<ViewTransition>` for shared-element morphs, page crossfades, and Sus
 - Lenis, ScrollSmoother, or eased page scrolling across routes: [Smooth scrolling](references/smooth-scroll.md), plus the [App Router integration](references/app-router-navigation.md#smooth-scrolling).
 - Curtains, first-visit preloaders, and shared-element morphs: [Transition archetypes](references/transition-archetypes.md), plus [where they live in the App Router](references/app-router-navigation.md#curtains-and-preloaders).
 - Touch, viewport changes, and device budgets: [Devices and input](references/devices.md).
+- Tauri, Electron, or Wails desktop shells: [Desktop webviews](references/desktop-webviews.md).
 - Before calling work done: [Verification](references/verification.md).
 
 Install the [official GSAP skills](https://github.com/greensock/gsap-skills) alongside this repository. Load `gsap-core` for API details and `gsap-react` for component setup only as needed.
